@@ -2,7 +2,7 @@ name: Collect and publish METARs and TAFs
 on:
   workflow_dispatch:
   schedule:
-    - cron: '20,50 * * * *'
+    - cron: '23,53 * * * *'
 permissions:
   contents: write
   pages: write
