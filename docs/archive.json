@@ -2054,5 +2054,37 @@
     "wind_kt": 5,
     "visibility": 0.93,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-01T20:50:00+00:00",
+    "metar": "METAR ELLX 012050Z 15005KT 120V190 2000 BR BKN001 01/01 Q1028 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-01T21:20:00+00:00",
+    "metar": "METAR ELLX 012120Z 17005KT 140V210 3000 BR SCT001 BKN002 01/01 Q1028 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-01T21:50:00+00:00",
+    "metar": "METAR ELLX 012150Z 15005KT 2000 BR SCT001 BKN002 01/01 Q1028 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-01T22:20:00+00:00",
+    "metar": "METAR ELLX 012220Z 16003KT 130V220 4000 BR SCT002 BKN003 01/01 Q1028 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1028
   }
 ]
