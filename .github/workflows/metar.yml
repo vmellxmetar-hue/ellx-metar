@@ -3,7 +3,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '20 * * * *'
-    - cron: '5,35,50 * * * *'
 permissions:
   contents: write
   pages: write
@@ -24,7 +23,6 @@ jobs:
           python-version: '3.12'
       - run: pip install openpyxl
       - name: Collect METARs hourly
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '20 * * * *'
         run: python collect.py
       - name: Collect TAFs
         continue-on-error: true
