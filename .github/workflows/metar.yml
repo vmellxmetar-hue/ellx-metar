@@ -27,12 +27,14 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '20 * * * *'
         run: python collect.py
       - name: Collect TAFs
+        continue-on-error: true
         run: python collect_taf.py
       - name: Save archives
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/archive.* docs/taf_archive.json
+          git add docs/archive.*
+          if [ -f docs/taf_archive.json ]; then git add docs/taf_archive.json; fi
           git diff --cached --quiet || (git commit -m 'Update ELLX archives' && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
