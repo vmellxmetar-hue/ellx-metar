@@ -2350,5 +2350,29 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-02T15:20:00+00:00",
+    "metar": "METAR ELLX 021520Z 16005KT 9999 SCT036 04/03 Q1029 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-02T15:50:00+00:00",
+    "metar": "METAR ELLX 021550Z 15004KT CAVOK 04/03 Q1029 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-02T16:20:00+00:00",
+    "metar": "METAR ELLX 021620Z 15004KT CAVOK 04/03 Q1029 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
