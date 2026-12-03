@@ -34,10 +34,13 @@ jobs:
 
       - run: pip install openpyxl
 
-      - name: Collect METARs hourly
+      - name: Collect METARs
+        id: metar
+        continue-on-error: true
         run: python collect.py
 
       - name: Collect TAFs
+        id: taf
         continue-on-error: true
         run: python collect_taf.py
 
@@ -46,6 +49,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/archive.*
+          if [ -f docs/collection_status.json ]; then git add docs/collection_status.json; fi
           if [ -f docs/taf_archive.json ]; then git add docs/taf_archive.json; fi
           git diff --cached --quiet || (git commit -m 'Update ELLX archives' && git push)
 
@@ -60,3 +64,7 @@ jobs:
         id: deployment
         with:
           artifact_name: github-pages
+
+      - name: Check collection outcomes
+        if: steps.metar.outcome != 'success' || steps.taf.outcome != 'success'
+        run: exit 1
