@@ -1,6 +1,9 @@
 import csv, io, json, pathlib, re, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
 
+from collection_status import monitored
+
+NIL_REPORTS = []
 P = pathlib.Path('docs/taf_archive.json')
 UTC = timezone.utc
 
@@ -26,6 +29,9 @@ def parse(body):
             raise ValueError('Malformed Ogimet row')
         base = datetime(*map(int,row[1:6]),tzinfo=UTC)
         raw = ' '.join(','.join(row[6:]).strip().rstrip('=').split())
+        if re.search(r'\bELLX\s+\d{6}Z\s+NIL$', raw):
+            NIL_REPORTS.append(raw)
+            continue
         m = re.search(r'\bELLX\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
         if not m:
             raise ValueError('Unsupported TAF: '+raw)
@@ -63,5 +69,7 @@ def main():
     temp.replace(P)
     print(f'Ogimet: {len(incoming)} received; {len(merged)-len(old)} net new; {len(merged)} archived')
 
+    return len(incoming)
+
 if __name__ == '__main__':
-    main()
+    monitored('taf', main, NIL_REPORTS)
