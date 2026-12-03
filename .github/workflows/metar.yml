@@ -51,6 +51,7 @@ jobs:
           git add docs/archive.*
           if [ -f docs/collection_status.json ]; then git add docs/collection_status.json; fi
           if [ -f docs/taf_archive.json ]; then git add docs/taf_archive.json; fi
+          if [ -f docs/taf_status_archive.json ]; then git add docs/taf_status_archive.json; fi
           git diff --cached --quiet || (git commit -m 'Update ELLX archives' && git push)
 
       - uses: actions/configure-pages@v5
