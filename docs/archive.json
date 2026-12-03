@@ -2526,5 +2526,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T02:50:00+00:00",
+    "metar": "METAR ELLX 030250Z VRB01KT 3000 -RA BR BKN021 04/03 Q1032 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 1.86,
+    "qnh_hpa": 1032
   }
 ]
