@@ -2,8 +2,8 @@
   "schema_version": 1,
   "metar": {
     "status": "failed",
-    "attempted_utc": "2026-12-03T23:23:24.139749+00:00",
-    "completed_utc": "2026-12-03T23:23:24.242137+00:00",
+    "attempted_utc": "2026-12-03T23:53:19.796991+00:00",
+    "completed_utc": "2026-12-03T23:53:39.868160+00:00",
     "last_success_utc": "2026-12-03T22:53:25.065463+00:00",
     "expected_airports": 1,
     "covered_airports": 0,
@@ -14,20 +14,20 @@
     "reports_by_airport": {
       "ELLX": 0
     },
-    "error": "HTTP Error 502: Bad Gateway",
+    "error": "HTTP Error 504: Gateway Time-out",
     "provider": "AWC"
   },
   "taf": {
     "status": "success",
-    "attempted_utc": "2026-12-03T23:23:24.346168+00:00",
-    "completed_utc": "2026-12-03T23:23:24.900162+00:00",
-    "last_success_utc": "2026-12-03T23:23:24.900162+00:00",
+    "attempted_utc": "2026-12-03T23:53:39.986450+00:00",
+    "completed_utc": "2026-12-03T23:53:40.317254+00:00",
+    "last_success_utc": "2026-12-03T23:53:40.317254+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
-    "reports_received": 5,
+    "reports_received": 6,
     "reports_by_airport": {
-      "ELLX": 5
+      "ELLX": 6
     },
     "error": null,
     "provider": "Ogimet",
