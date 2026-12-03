@@ -4,6 +4,7 @@ from datetime import datetime, timedelta, timezone
 from collection_status import monitored
 
 NIL_REPORTS = []
+STATUS_EVENTS = []
 P = pathlib.Path('docs/taf_archive.json')
 UTC = timezone.utc
 
@@ -29,8 +30,11 @@ def parse(body):
             raise ValueError('Malformed Ogimet row')
         base = datetime(*map(int,row[1:6]),tzinfo=UTC)
         raw = ' '.join(','.join(row[6:]).strip().rstrip('=').split())
-        if re.search(r'\bELLX\s+\d{6}Z\s+NIL$', raw):
-            NIL_REPORTS.append(raw)
+        event = re.search(r'\bELLX\s+(\d{2})(\d{2})(\d{2})Z\s+(?:\d{4}/\d{4}\s+)?(NIL|CNL)$', raw)
+        if event:
+            d,h,mi,state = event.groups()
+            STATUS_EVENTS.append(dict(issue=resolve(base,d,h,mi).isoformat(),raw=raw,status=state))
+            if state == 'NIL': NIL_REPORTS.append(raw)
             continue
         m = re.search(r'\bELLX\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
         if not m:
@@ -42,7 +46,7 @@ def parse(body):
         if not timedelta(0) < end-start <= timedelta(hours=72):
             raise ValueError('Invalid validity: '+raw)
         result.append(dict(issue=issue.isoformat(),start=start.isoformat(),end=end.isoformat(),raw=raw))
-    if not result:
+    if not result and not STATUS_EVENTS:
         raise ValueError('No valid ELLX TAFs returned; archive unchanged')
     return result
 
@@ -50,6 +54,8 @@ def key(row):
     return (row['issue'], ' '.join(row['raw'].strip().rstrip('=').split()))
 
 def main():
+    STATUS_EVENTS.clear()
+    NIL_REPORTS.clear()
     old = json.loads(P.read_text()) if P.exists() else []
     now = datetime.now(UTC)
     begin = now-timedelta(days=1 if old else 7)
@@ -60,6 +66,14 @@ def main():
     url = 'https://www.ogimet.com/cgi-bin/gettafor?'+urllib.parse.urlencode(params)
     with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'ELLX-TAF-Archive/9.0'}),timeout=60) as response:
         incoming = parse(response.read().decode('utf-8-sig'))
+    if STATUS_EVENTS:
+        q = P.with_name('taf_status_archive.json')
+        previous = json.loads(q.read_text()) if q.exists() else []
+        events = {key(r):r for r in previous + STATUS_EVENTS}
+        q.parent.mkdir(parents=True,exist_ok=True)
+        tmp = q.with_suffix('.tmp')
+        tmp.write_text(json.dumps(sorted(events.values(),key=key),indent=2)+'\n')
+        tmp.replace(q)
     merged = {key(r):r for r in old}
     for r in incoming:
         merged[key(r)] = r
