@@ -3166,5 +3166,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-04T18:50:00+00:00",
+    "metar": "METAR ELLX 041850Z 12003KT 8000 BKN007 03/03 Q1035 BECMG 4000 BR BKN004",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1035
   }
 ]
