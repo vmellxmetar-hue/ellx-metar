@@ -2846,5 +2846,29 @@
     "wind_kt": 4,
     "visibility": 0.06,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T22:50:00+00:00",
+    "metar": "METAR ELLX 032250Z 07004KT 0100 R24/0375N FG VV001 05/05 Q1036 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T23:20:00+00:00",
+    "metar": "METAR ELLX 032320Z 07006KT 0100 R24/0500N FG VV001 05/05 Q1035 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": 0.06,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T23:50:00+00:00",
+    "metar": "METAR ELLX 032350Z 10003KT 040V140 0100 R24/0450N FG VV001 05/05 Q1035 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1035
   }
 ]

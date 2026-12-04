@@ -1,27 +1,25 @@
 {
   "schema_version": 1,
   "metar": {
-    "status": "failed",
-    "attempted_utc": "2026-12-03T23:53:19.796991+00:00",
-    "completed_utc": "2026-12-03T23:53:39.868160+00:00",
-    "last_success_utc": "2026-12-03T22:53:25.065463+00:00",
+    "status": "success",
+    "attempted_utc": "2026-12-04T00:23:20.373402+00:00",
+    "completed_utc": "2026-12-04T00:23:23.051396+00:00",
+    "last_success_utc": "2026-12-04T00:23:23.051396+00:00",
     "expected_airports": 1,
-    "covered_airports": 0,
-    "missing_airports": [
-      "ELLX"
-    ],
-    "reports_received": 0,
+    "covered_airports": 1,
+    "missing_airports": [],
+    "reports_received": 47,
     "reports_by_airport": {
-      "ELLX": 0
+      "ELLX": 47
     },
-    "error": "HTTP Error 504: Gateway Time-out",
+    "error": null,
     "provider": "AWC"
   },
   "taf": {
     "status": "success",
-    "attempted_utc": "2026-12-03T23:53:39.986450+00:00",
-    "completed_utc": "2026-12-03T23:53:40.317254+00:00",
-    "last_success_utc": "2026-12-03T23:53:40.317254+00:00",
+    "attempted_utc": "2026-12-04T00:23:23.114409+00:00",
+    "completed_utc": "2026-12-04T00:23:23.678919+00:00",
+    "last_success_utc": "2026-12-04T00:23:23.678919+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
