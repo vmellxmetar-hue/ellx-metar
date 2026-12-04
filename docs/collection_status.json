@@ -2,24 +2,24 @@
   "schema_version": 1,
   "metar": {
     "status": "success",
-    "attempted_utc": "2026-12-04T08:27:18.854045+00:00",
-    "completed_utc": "2026-12-04T08:27:19.093793+00:00",
-    "last_success_utc": "2026-12-04T08:27:19.093793+00:00",
+    "attempted_utc": "2026-12-04T08:53:21.699885+00:00",
+    "completed_utc": "2026-12-04T08:53:24.173061+00:00",
+    "last_success_utc": "2026-12-04T08:53:24.173061+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
-    "reports_received": 48,
+    "reports_received": 47,
     "reports_by_airport": {
-      "ELLX": 48
+      "ELLX": 47
     },
     "error": null,
     "provider": "AWC"
   },
   "taf": {
     "status": "success",
-    "attempted_utc": "2026-12-04T08:27:19.186889+00:00",
-    "completed_utc": "2026-12-04T08:27:19.793913+00:00",
-    "last_success_utc": "2026-12-04T08:27:19.793913+00:00",
+    "attempted_utc": "2026-12-04T08:53:24.254052+00:00",
+    "completed_utc": "2026-12-04T08:53:24.860409+00:00",
+    "last_success_utc": "2026-12-04T08:53:24.860409+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
