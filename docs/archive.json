@@ -3542,5 +3542,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-05T18:20:00+00:00",
+    "metar": "METAR ELLX 051820Z 06006KT 9999 SCT011 01/M01 Q1034 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
