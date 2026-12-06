@@ -1,27 +1,25 @@
 {
   "schema_version": 1,
   "metar": {
-    "status": "failed",
-    "attempted_utc": "2026-12-06T15:23:26.679462+00:00",
-    "completed_utc": "2026-12-06T15:23:27.037424+00:00",
-    "last_success_utc": "2026-12-06T14:53:20.618655+00:00",
+    "status": "success",
+    "attempted_utc": "2026-12-06T15:53:18.069671+00:00",
+    "completed_utc": "2026-12-06T15:53:18.310013+00:00",
+    "last_success_utc": "2026-12-06T15:53:18.310013+00:00",
     "expected_airports": 1,
-    "covered_airports": 0,
-    "missing_airports": [
-      "ELLX"
-    ],
-    "reports_received": 0,
+    "covered_airports": 1,
+    "missing_airports": [],
+    "reports_received": 47,
     "reports_by_airport": {
-      "ELLX": 0
+      "ELLX": 47
     },
-    "error": "HTTP Error 502: Bad Gateway",
+    "error": null,
     "provider": "AWC"
   },
   "taf": {
     "status": "success",
-    "attempted_utc": "2026-12-06T15:23:27.106073+00:00",
-    "completed_utc": "2026-12-06T15:23:27.441407+00:00",
-    "last_success_utc": "2026-12-06T15:23:27.441407+00:00",
+    "attempted_utc": "2026-12-06T15:53:18.389645+00:00",
+    "completed_utc": "2026-12-06T15:53:18.764362+00:00",
+    "last_success_utc": "2026-12-06T15:53:18.764362+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
