@@ -3846,5 +3846,13 @@
     "wind_kt": 6,
     "visibility": 4.97,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-06T13:20:00+00:00",
+    "metar": "METAR ELLX 061320Z 06006KT 8000 FEW004 M00/M01 Q1037 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1037
   }
 ]
