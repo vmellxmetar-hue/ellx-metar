@@ -3926,5 +3926,13 @@
     "wind_kt": 12,
     "visibility": 0.12,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T18:20:00+00:00",
+    "metar": "METAR ELLX 061820Z 05010KT 0200 R06/0800VP2000D FZFG VV002 M02/M02 Q1038 TEMPO 0800 BKN002",
+    "temperature_c": -2,
+    "wind_kt": 10,
+    "visibility": 0.12,
+    "qnh_hpa": 1038
   }
 ]
