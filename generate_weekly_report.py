@@ -4,6 +4,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from openpyxl import Workbook, load_workbook
 from openpyxl.chart import BarChart, Reference
+from openpyxl.chart.shapes import GraphicalProperties
+from openpyxl.drawing.line import LineProperties
 from openpyxl.styles import Font
 from openpyxl.utils import get_column_letter
 from generate_daily_report import ROOT, UTC, AIR, COL, setup, header, paint, load, report
@@ -44,7 +46,28 @@ def weekly(monday, archives, output):
         vals=counts(i);d.append([str(day)]+[v if any(a[mode][i] for a in data.values()) else None for v,mode in zip(vals,['met','met','taf','taf'])])
     expected=len(AIR)*168;status='Complete' if coverage==expected and all(all(a['taf']) for a in data.values()) else 'Partial'
     d.append([f'{status} | METAR hourly coverage {coverage}/{expected}; not a guarantee of complete data.']);d.merge_cells('A15:E15');d.append(['TAF includes superseded forecasts. Grey means no archived data; green means no recorded FZFG.']);d.merge_cells('A16:E16')
-    chart=BarChart();chart.title='Daily affected airports';chart.add_data(Reference(d,min_col=2,max_col=5,min_row=7,max_row=14),titles_from_data=True);chart.set_categories(Reference(d,min_col=1,min_row=8,max_row=14));chart.height=10;chart.width=24;d.add_chart(chart,'A18')
+    chart=BarChart()
+    chart.title='Daily FZFG — Affected Airports'
+    chart.add_data(Reference(d,min_col=2,max_col=5,min_row=7,max_row=14),titles_from_data=True)
+    chart.set_categories(Reference(d,min_col=1,min_row=8,max_row=14))
+    chart.x_axis.title='Date (UTC)'
+    chart.y_axis.title='Number of airports'
+    for axis in (chart.x_axis,chart.y_axis):
+        axis.delete=False
+        axis.tickLblPos='nextTo'
+    chart.x_axis.tickLblSkip=1
+    chart.y_axis.scaling.min=0
+    chart.y_axis.numFmt='0'
+    peak=max((d.cell(r,c).value or 0 for r in range(8,15) for c in range(2,6)),default=0)
+    step=1 if peak<=10 else 2 if peak<=20 else 5 if peak<=40 else 10
+    chart.y_axis.majorUnit=step
+    chart.y_axis.scaling.max=max(step*4,((peak//step)+1)*step)
+    chart.legend.position='b'
+    chart.legend.overlay=False
+    chart.y_axis.majorGridlines.spPr=GraphicalProperties(ln=LineProperties(solidFill='D9E1E8',w=9525))
+    chart.height=13
+    chart.width=29
+    d.add_chart(chart,'A18')
     for mode,label in [('met','METAR'),('taf','TAF')]:
         m.append([label]);m.append(['ICAO','Airport']+[x.strftime('%a %d %b') for x in days]);header(m,m.max_row)
         for icao,iata,name,country in AIR:
