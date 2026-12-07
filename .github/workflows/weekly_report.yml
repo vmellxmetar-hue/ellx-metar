@@ -1,4 +1,4 @@
-name: Generate weekly FZFG report (TEST)
+name: Generate weekly FZFG report
 on:
   workflow_dispatch:
     inputs:
