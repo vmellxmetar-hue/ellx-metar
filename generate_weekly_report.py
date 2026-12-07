@@ -77,7 +77,6 @@ def weekly(monday, archives, output):
     for icao,iata,name,country in AIR:
         a=data[icao];s.append([icao,iata,name,len(a['obs']),len(a['fc']),sum(k>=2 for k in a['met']),sum(k>=2 for k in a['taf']),min(a['vis'],default=None),country]);r=s.max_row
         for j,mode in [(4,'met'),(5,'taf'),(6,'met'),(7,'taf')]:paint(s.cell(r,j),max(a[mode]))
-        s.cell(r,1).hyperlink='https://vmellxmetar-hue.github.io/ellx-metar/metar.html?airport='+icao;s.cell(r,1).font=Font(color='145C85',underline='single')
     s.auto_filter.ref=f'A3:I{s.max_row}'
     for sheet,widths in [(d,[28,29,29,29,29]),(m,[10,30]+[15]*7),(s,[10,10,30,17,17,17,17,24,24])]:
         sheet.sheet_view.showGridLines=False

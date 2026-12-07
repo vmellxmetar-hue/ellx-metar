@@ -58,7 +58,7 @@ def report(day,archives,out):
  d.append([None]);d.append(['AIRPORTS AFFECTED BY FZFG']);d.append(['ICAO','IATA','Airport','METAR with FZFG','TAF with FZFG']);header(d,8)
  for icao,iata,name,mc,tc,ms,ts in stats:
   if not(mc or tc):continue
-  d.append([icao,iata,name,mc,tc]);r=d.max_row;c=d.cell(r,1);c.hyperlink='https://vmellxmetar-hue.github.io/ellx-metar/metar.html?airport='+icao;c.font=Font(color='145C85',underline='single');paint(d.cell(r,4),ms);paint(d.cell(r,5),ts)
+  d.append([icao,iata,name,mc,tc]);r=d.max_row;c=d.cell(r,1);paint(d.cell(r,4),ms);paint(d.cell(r,5),ts)
  d.auto_filter.ref=f'A8:E{d.max_row}';d.append(['Counters count airports; table counts distinct reports. TAF includes superseded forecasts.']);d.append([f'METAR hourly coverage: {coverage}/{79*24}. Grey = unavailable; green = available without recorded FZFG.']);d.append(['TAF matrix represents archived forecast mentions, not latest forecast availability.']);
  for r in range(d.max_row-2,d.max_row+1):d.merge_cells(start_row=r,start_column=1,end_row=r,end_column=5);d.cell(r,1).alignment=Alignment(wrap_text=True);d.row_dimensions[r].height=30
  for label,rows in zip(['METAR — worst report per hour','TAF — all archived forecast windows'],matrices):
