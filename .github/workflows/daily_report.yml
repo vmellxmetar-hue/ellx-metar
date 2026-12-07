@@ -1,4 +1,4 @@
-name: Generate daily FZFG report (TEST)
+name: Generate daily FZFG report
 on:
   workflow_dispatch:
     inputs:
