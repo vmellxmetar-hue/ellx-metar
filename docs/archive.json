@@ -4046,5 +4046,13 @@
     "wind_kt": 7,
     "visibility": 0.37,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-07T01:50:00+00:00",
+    "metar": "METAR ELLX 070150Z AUTO 05007KT 0350 0100// R24/0350V0500N FZFG VV001 M03/M03 Q1038 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 7,
+    "visibility": 0.22,
+    "qnh_hpa": 1038
   }
 ]
