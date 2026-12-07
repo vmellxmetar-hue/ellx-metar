@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06",
+    "file": "FZFG_Network_Report_2026-12-06.xlsx",
+    "coverage_hours": 1879,
+    "expected_hours": 1896,
+    "status": "Partial"
+  },
+  {
     "date": "2026-12-05",
     "file": "FZFG_Network_Report_2026-12-05.xlsx",
     "coverage_hours": 1880,
