@@ -4726,5 +4726,13 @@
     "wind_kt": 9,
     "visibility": 1.86,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T20:20:00+00:00",
+    "metar": "METAR ELLX 082020Z 26009KT 3500 BR OVC003 M02/M02 Q1031 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 9,
+    "visibility": 2.17,
+    "qnh_hpa": 1031
   }
 ]
