@@ -4598,5 +4598,13 @@
     "wind_kt": 6,
     "visibility": 1.86,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-08T12:20:00+00:00",
+    "metar": "METAR ELLX 081220Z 23006KT 2500 BR OVC003 M03/M03 Q1034 TEMPO 3000 BR BKN004",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 1.55,
+    "qnh_hpa": 1034
   }
 ]
