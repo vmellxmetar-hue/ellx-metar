@@ -4662,5 +4662,21 @@
     "wind_kt": 6,
     "visibility": 0.25,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-08T16:20:00+00:00",
+    "metar": "METAR ELLX 081620Z 25007KT 0600 R24/P2000N FZFG BKN001 M02/M02 Q1032 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 0.37,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-08T16:50:00+00:00",
+    "metar": "METAR ELLX 081650Z 25008KT 1000 R24/P2000N BR OVC002 M02/M02 Q1032 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": 0.62,
+    "qnh_hpa": 1032
   }
 ]
