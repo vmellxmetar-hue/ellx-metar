@@ -2,9 +2,9 @@
   "schema_version": 1,
   "metar": {
     "status": "success",
-    "attempted_utc": "2026-12-08T22:53:18.590818+00:00",
-    "completed_utc": "2026-12-08T22:53:19.051905+00:00",
-    "last_success_utc": "2026-12-08T22:53:19.051905+00:00",
+    "attempted_utc": "2026-12-08T23:23:19.887997+00:00",
+    "completed_utc": "2026-12-08T23:23:31.043052+00:00",
+    "last_success_utc": "2026-12-08T23:23:31.043052+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
@@ -17,15 +17,15 @@
   },
   "taf": {
     "status": "success",
-    "attempted_utc": "2026-12-08T22:53:19.140934+00:00",
-    "completed_utc": "2026-12-08T22:53:19.467384+00:00",
-    "last_success_utc": "2026-12-08T22:53:19.467384+00:00",
+    "attempted_utc": "2026-12-08T23:23:31.124078+00:00",
+    "completed_utc": "2026-12-08T23:23:31.581792+00:00",
+    "last_success_utc": "2026-12-08T23:23:31.581792+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],
-    "reports_received": 6,
+    "reports_received": 5,
     "reports_by_airport": {
-      "ELLX": 6
+      "ELLX": 5
     },
     "error": null,
     "provider": "Ogimet",
