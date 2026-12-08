@@ -4622,5 +4622,21 @@
     "wind_kt": 6,
     "visibility": 0.62,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T13:50:00+00:00",
+    "metar": "METAR ELLX 081350Z 22005KT 190V260 1000 BR OVC002 M02/M03 Q1033 TEMPO 3000 BR BKN004",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 0.62,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T14:20:00+00:00",
+    "metar": "METAR ELLX 081420Z 22005KT 190V260 1000 BR OVC002 M02/M02 Q1033 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 0.62,
+    "qnh_hpa": 1033
   }
 ]
