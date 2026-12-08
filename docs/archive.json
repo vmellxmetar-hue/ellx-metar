@@ -4774,5 +4774,13 @@
     "wind_kt": 8,
     "visibility": 1.86,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-08T23:20:00+00:00",
+    "metar": "METAR ELLX 082320Z 23007KT 190V260 1000 R24/P2000N -FZDZ SCT001 BKN002 M02/M02 Q1030 TEMPO NSW",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 0.62,
+    "qnh_hpa": 1030
   }
 ]
