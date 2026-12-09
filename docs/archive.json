@@ -5038,5 +5038,13 @@
     "wind_kt": 9,
     "visibility": 0.12,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T15:50:00+00:00",
+    "metar": "METAR ELLX 091550Z 25009KT 230V290 0200 R24/P2000N -DZ FG OVC001 03/03 Q1020 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": 0.12,
+    "qnh_hpa": 1020
   }
 ]
