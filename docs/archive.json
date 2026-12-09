@@ -4854,5 +4854,13 @@
     "wind_kt": 7,
     "visibility": 0.19,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-09T04:20:00+00:00",
+    "metar": "METAR ELLX 090420Z 22009KT 0300 R24/1100N FZFG VV002 M01/M01 Q1026 TEMPO -FZRA",
+    "temperature_c": -1,
+    "wind_kt": 9,
+    "visibility": 0.19,
+    "qnh_hpa": 1026
   }
 ]
