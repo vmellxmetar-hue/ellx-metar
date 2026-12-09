@@ -4878,5 +4878,13 @@
     "wind_kt": 9,
     "visibility": 0.31,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-09T05:50:00+00:00",
+    "metar": "METAR ELLX 090550Z 22011KT 2000 BR OVC002 M01/M01 Q1025 TEMPO 2000 BR BKN004",
+    "temperature_c": -1,
+    "wind_kt": 11,
+    "visibility": 1.24,
+    "qnh_hpa": 1025
   }
 ]
