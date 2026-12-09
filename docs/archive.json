@@ -4958,5 +4958,13 @@
     "wind_kt": 8,
     "visibility": 0.5,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-09T10:50:00+00:00",
+    "metar": "METAR ELLX 091050Z 24008KT 0800 R24/1800U OVC001 M00/M00 Q1023 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.5,
+    "qnh_hpa": 1023
   }
 ]
