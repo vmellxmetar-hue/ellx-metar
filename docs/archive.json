@@ -5078,5 +5078,13 @@
     "wind_kt": 7,
     "visibility": 0.62,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T18:20:00+00:00",
+    "metar": "METAR ELLX 091820Z 27008KT 240V300 0300 R24/1800D FG VV002 04/04 Q1020 TEMPO 1200 BR",
+    "temperature_c": 4,
+    "wind_kt": 8,
+    "visibility": 0.19,
+    "qnh_hpa": 1020
   }
 ]
