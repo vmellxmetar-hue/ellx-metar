@@ -5070,5 +5070,13 @@
     "wind_kt": 9,
     "visibility": 0.62,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T17:50:00+00:00",
+    "metar": "METAR ELLX 091750Z 27007KT 230V290 1000 R24/P2000N BR OVC001 04/04 Q1020 TEMPO 1800 BR",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": 0.62,
+    "qnh_hpa": 1020
   }
 ]
