@@ -4798,5 +4798,13 @@
     "wind_kt": 8,
     "visibility": 1.49,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-09T00:50:00+00:00",
+    "metar": "METAR ELLX 090050Z AUTO 25009KT 2000 BR OVC002/// M02/M02 Q1029 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 9,
+    "visibility": 1.24,
+    "qnh_hpa": 1029
   }
 ]
