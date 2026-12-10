@@ -5270,5 +5270,13 @@
     "wind_kt": 9,
     "visibility": 0.31,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-10T06:50:00+00:00",
+    "metar": "METAR ELLX 100650Z 24009KT 0500 R24/P2000N FG -DZ OVC001 07/07 Q1015 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 0.31,
+    "qnh_hpa": 1015
   }
 ]
