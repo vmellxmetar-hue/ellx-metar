@@ -5454,5 +5454,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-10T18:20:00+00:00",
+    "metar": "METAR ELLX 101820Z 27012KT 9999 FEW011 SCT017 BKN021 08/07 Q1005 TEMPO SHRA BKN010TCU",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
