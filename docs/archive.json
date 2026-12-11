@@ -5694,5 +5694,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-11T09:20:00+00:00",
+    "metar": "METAR ELLX 110920Z 27009KT 230V300 CAVOK 03/01 Q1013 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
