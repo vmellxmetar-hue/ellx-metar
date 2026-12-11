@@ -5574,5 +5574,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-11T01:50:00+00:00",
+    "metar": "METAR ELLX 110150Z AUTO 27012KT 9999 FEW013/// SCT017/// BKN019/// 07/05 Q1007 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
