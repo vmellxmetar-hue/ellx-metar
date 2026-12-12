@@ -6070,5 +6070,13 @@
     "wind_kt": 6,
     "visibility": 0.06,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T08:50:00+00:00",
+    "metar": "METAR ELLX 120850Z 25007KT 0600 R24/P2000N FG BKN002 02/02 Q1021 BECMG 2500",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": 0.37,
+    "qnh_hpa": 1021
   }
 ]
