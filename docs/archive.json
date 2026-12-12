@@ -6046,5 +6046,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T07:20:00+00:00",
+    "metar": "METAR ELLX 120720Z 22005KT 190V250 0100 R24/1300VP2000U FG BKN001 01/01 Q1021 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.06,
+    "qnh_hpa": 1021
   }
 ]
