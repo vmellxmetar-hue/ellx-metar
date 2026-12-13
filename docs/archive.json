@@ -6326,5 +6326,13 @@
     "wind_kt": 8,
     "visibility": 1.24,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-13T00:50:00+00:00",
+    "metar": "METAR ELLX 130050Z AUTO 19009KT 160V220 2000 -RA BR OVC002/// //////TCU 01/01 Q1017 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 1.24,
+    "qnh_hpa": 1017
   }
 ]
