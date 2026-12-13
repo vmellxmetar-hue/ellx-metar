@@ -6382,5 +6382,13 @@
     "wind_kt": 10,
     "visibility": 0.31,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T04:20:00+00:00",
+    "metar": "METAR ELLX 130420Z 20010KT 1000 R24/P2000N -RA BR BKN001 03/03 Q1014 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": 0.62,
+    "qnh_hpa": 1014
   }
 ]
