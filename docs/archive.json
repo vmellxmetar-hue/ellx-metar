@@ -6518,5 +6518,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-13T12:50:00+00:00",
+    "metar": "METAR ELLX 131250Z 28016KT 250V310 9999 SCT015 08/06 Q1014 TEMPO 28015G25KT",
+    "temperature_c": 8,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
