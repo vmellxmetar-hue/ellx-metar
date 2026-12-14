@@ -1,5 +1,14 @@
 [
   {
+    "week": "2026-W50",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "file": "FZFG_Weekly_Report_2026-W50.xlsx",
+    "status": "Partial",
+    "coverage_hours": 13133,
+    "expected_hours": 13272
+  },
+  {
     "week": "2026-W49",
     "start": "2026-11-30",
     "end": "2026-12-06",
