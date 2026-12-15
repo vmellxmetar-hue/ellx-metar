@@ -7182,5 +7182,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR ELLX 150620Z 22007KT 7000 SCT003 BKN006 07/07 Q1027 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 4.35,
+    "qnh_hpa": 1027
   }
 ]
