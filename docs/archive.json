@@ -7454,5 +7454,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T23:20:00+00:00",
+    "metar": "METAR ELLX 152320Z 20005KT 0600 R24/P2000N -DZ FG BKN002 OVC006 07/07 Q1026 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 0.37,
+    "qnh_hpa": 1026
   }
 ]
