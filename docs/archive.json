@@ -7686,5 +7686,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-16T13:50:00+00:00",
+    "metar": "METAR ELLX 161350Z 17008KT 140V200 9999 FEW011 BKN016 08/05 Q1021 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
