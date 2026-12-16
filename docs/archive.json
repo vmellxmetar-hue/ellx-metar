@@ -7534,5 +7534,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T04:20:00+00:00",
+    "metar": "METAR ELLX 160420Z 19005KT 160V220 9999 OVC029 07/06 Q1025 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
