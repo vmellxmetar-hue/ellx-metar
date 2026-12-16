@@ -7790,5 +7790,13 @@
     "wind_kt": 5,
     "visibility": 3.11,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-16T20:20:00+00:00",
+    "metar": "METAR ELLX 162020Z 16006KT 4000 BR NSC 02/02 Q1018 TEMPO 2500",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 2.49,
+    "qnh_hpa": 1018
   }
 ]
