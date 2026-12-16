@@ -7814,5 +7814,13 @@
     "wind_kt": 7,
     "visibility": 1.86,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-16T21:50:00+00:00",
+    "metar": "METAR ELLX 162150Z 17007KT 5000 BR FEW003 03/03 Q1017 TEMPO 3000",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 3.11,
+    "qnh_hpa": 1017
   }
 ]
