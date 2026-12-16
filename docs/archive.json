@@ -7838,5 +7838,13 @@
     "wind_kt": 8,
     "visibility": 3.11,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-16T23:20:00+00:00",
+    "metar": "METAR ELLX 162320Z 19008KT CAVOK 03/03 Q1016 TEMPO 3000",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
