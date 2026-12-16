@@ -7774,5 +7774,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-16T19:20:00+00:00",
+    "metar": "METAR ELLX 161920Z 18006KT 6000 NSC 03/03 Q1019 BECMG 4000 BR",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1019
   }
 ]
