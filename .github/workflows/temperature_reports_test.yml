@@ -1,0 +1,52 @@
+name: Generate FZFG reports with temperatures (TEST)
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Daily report UTC date YYYY-MM-DD (leave blank for weekly only)'
+        type: string
+        required: false
+      week:
+        description: 'Weekly report ISO week YYYY-Www (leave blank for daily only)'
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/checkout@v5
+        with:
+          repository: vmellxmetar-hue/ellx-outstations
+          ref: main
+          path: outstation-source
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl
+      - name: Generate TEST reports from archives
+        env:
+          REPORT_DATE: ${{ inputs.date }}
+          REPORT_WEEK: ${{ inputs.week }}
+        run: |
+          if [ -z "$REPORT_DATE" ] && [ -z "$REPORT_WEEK" ]; then
+            echo 'Enter a completed date, week, or both.'; exit 1
+          fi
+          if [ -n "$REPORT_DATE" ]; then
+            python generate_temperature_reports_test.py --outstations outstation-source --date "$REPORT_DATE"
+          fi
+          if [ -n "$REPORT_WEEK" ]; then
+            python generate_temperature_reports_test.py --outstations outstation-source --week "$REPORT_WEEK"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: V22-FZFG-temperature-TEST
+          path: |
+            docs/test-v22/reports/*.xlsx
+            docs/test-v22/weekly/*.xlsx
+          if-no-files-found: error
