@@ -7894,5 +7894,13 @@
     "wind_kt": 8,
     "visibility": 1.24,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T02:50:00+00:00",
+    "metar": "METAR ELLX 170250Z 18008KT 150V210 4500 BR NSC 03/03 Q1015 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": 2.8,
+    "qnh_hpa": 1015
   }
 ]
