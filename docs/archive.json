@@ -7998,5 +7998,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-17T09:20:00+00:00",
+    "metar": "METAR ELLX 170920Z 18008KT 7000 BKN011 06/05 Q1014 TEMPO BKN007",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
   }
 ]
