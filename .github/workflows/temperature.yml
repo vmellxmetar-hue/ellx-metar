@@ -1,4 +1,4 @@
-name: Collect Open-Meteo temperature (TEST)
+name: Collect Open-Meteo temperature
 on:
   workflow_dispatch:
 permissions:
@@ -49,7 +49,7 @@ jobs:
           if [ -d docs/test-v22/temperature_associations ]; then
             git add docs/test-v22/temperature_associations
           fi
-          git diff --cached --quiet || (git commit -m 'Update test temperature snapshots and associations' && git push)
+          git diff --cached --quiet || (git commit -m 'Update temperature snapshots and associations' && git push)
 
       - uses: actions/configure-pages@v5
 

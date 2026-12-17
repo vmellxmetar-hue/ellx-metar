@@ -38,13 +38,13 @@ jobs:
         run: |
           args=(--outstations outstation-source)
           if [ -n "$REPORT_DATE" ]; then args+=(--date "$REPORT_DATE"); fi
-          python generate_daily_report.py "${args[@]}"
+          python generate_temperature_reports.py --kind daily "${args[@]}"
       - name: Save reports
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/test-v21/reports
-          git diff --cached --quiet || (git commit -m 'Update test FZFG reports' && git push)
+          git diff --cached --quiet || (git commit -m 'Update daily FZFG reports' && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
