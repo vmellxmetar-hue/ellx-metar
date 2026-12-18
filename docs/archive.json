@@ -8326,5 +8326,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR ELLX 180550Z 18004KT 140V220 9999 -RA NSC 08/05 Q1003 TEMPO RA",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
