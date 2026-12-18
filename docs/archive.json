@@ -8446,5 +8446,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-18T13:20:00+00:00",
+    "metar": "METAR ELLX 181320Z 15006KT CAVOK 09/05 Q1000 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
