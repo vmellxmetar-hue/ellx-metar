@@ -12,7 +12,7 @@ const $=id=>document.getElementById(id);const el=(tag,text,cls)=>{let x=document
 const utc=x=>Number.isFinite(Date.parse(x))?new Date(x).toISOString().slice(0,19).replace('T',' '):'Unavailable';
 async function read(url){const r=await fetch(url+'?fresh='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 function next(minutes,now){let d=new Date(now);d.setUTCSeconds(0,0);for(let i=0;i<=60;i++,d.setUTCMinutes(d.getUTCMinutes()+1))if(+d>now&&minutes.includes(d.getUTCMinutes()))return utc(d);return 'Unavailable'}
-const configs=[['Luxembourg','metar','AWC',1,[23,53]],['Luxembourg','taf','Ogimet',1,[23,53]],['Outstations','metar','AWC',78,[10,40]],['Outstations','taf','Ogimet',78,[40]]];
+const configs=[['Luxembourg','metar','AWC',1,[23,53]],['Luxembourg','taf','Ogimet',1,[23,53]],['Outstations','metar','AWC',78,[14,44]],['Outstations','taf','Ogimet',78,[44]]];
 
 function temperatureHealth(response,now){
  const d=response.value, valid=Number.isInteger(d?.covered)&&Number.isInteger(d?.expected)&&d.expected>0&&d.covered>=0&&d.covered<=d.expected&&Number.isFinite(Date.parse(d.attempted_utc));
