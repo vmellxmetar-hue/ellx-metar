@@ -8454,5 +8454,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-18T13:50:00+00:00",
+    "metar": "METAR ELLX 181350Z COR 17006KT 140V210 9999 SCT030 09/05 Q1000 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
