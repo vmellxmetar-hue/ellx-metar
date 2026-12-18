@@ -8302,5 +8302,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR ELLX 180420Z 17008KT 140V200 CAVOK 08/05 Q1004 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
