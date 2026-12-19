@@ -8630,5 +8630,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T00:50:00+00:00",
+    "metar": "METAR ELLX 190050Z AUTO 18009KT 9999 FEW011/// SCT016/// BKN018/// 07/06 Q0997 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
