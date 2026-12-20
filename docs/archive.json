@@ -9134,5 +9134,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-20T08:20:00+00:00",
+    "metar": "METAR ELLX 200820Z 16009KT 140V200 9999 BKN041 06/04 Q0992 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]
