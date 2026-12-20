@@ -9022,5 +9022,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-20T01:20:00+00:00",
+    "metar": "METAR ELLX 200120Z AUTO 17008KT 140V200 9999 FEW057/// 06/05 Q0991 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]
