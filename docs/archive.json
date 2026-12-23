@@ -10230,5 +10230,13 @@
     "wind_kt": 9,
     "visibility": 2.49,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T04:50:00+00:00",
+    "metar": "METAR ELLX 230450Z 26010KT 4000 BR BKN003 05/05 Q1020 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": 2.49,
+    "qnh_hpa": 1020
   }
 ]
