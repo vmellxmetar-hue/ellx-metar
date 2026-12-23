@@ -138,7 +138,7 @@ body[data-view] .railFoot small{color:#afc2d6;margin-top:6px;display:block}
 .top24 time{margin-left:auto;font:600 14px monospace;color:var(--ink)}
 .test24{color:var(--accent);font-weight:750;letter-spacing:1px;padding:4px 8px;border:1px solid var(--line);background:var(--hover);border-radius:5px;font-size:11px}
 body[data-view] :is(button:not(#calendar *, .leaflet-container *),#dailyExcel){display:inline-flex;align-items:center;gap:7px;justify-content:center;vertical-align:middle}
-body[data-view] .top24 .menu24{display:none}
+body[data-view].railClosed{--rail:0px}
 body[data-view] .top24 button{font-size:12px;min-height:34px;padding:6px 10px}
 body[data-view] :is(.filters,.sheet,.tablewrap,.airport-picker,section,article:not(.fz,.orange),.controls,.timeline-filters){background:var(--paper);border-color:var(--line)}
 body[data-view] :is(input:not([type=checkbox],[type=radio]),select,button:not(#calendar *, .leaflet-container *,[aria-pressed=true]),.map-modes button[aria-pressed=false]){background:var(--paper);color:var(--ink);border-color:var(--line)}
@@ -156,7 +156,7 @@ body[data-view=index] #stats>div::before{content:'';display:inline-block;backgro
 body[data-view=index] #stats>div b{font-size:30px;font-weight:650;letter-spacing:-.8px;margin-top:6px}
 body[data-view=index] #stats>div[aria-pressed=true]{background:var(--hover)!important;border-color:var(--tone)}
 body[data-view=index] #stats>div:is(:hover,:focus-visible){border-color:var(--tone)}
-#stats [data-key=all]{order:3;--tone:var(--accent)}
+#stats [data-key=all]{order:0;--tone:var(--accent)}
 #stats [data-key=stale]{--tone:var(--muted)}
 #stats [data-key^=cold]{--tone:var(--blue)}
 [data-theme=dark] #stats :is([data-key=obs],[data-key=taf]){--tone:#ffc477}
@@ -220,15 +220,15 @@ body[data-theme=dark] .wx{filter:brightness(.91)}
 @media(max-width:1300px){
 body[data-view]{--rail:182px;--pad:18px}
 body[data-view=index] #stats{grid-template-columns:repeat(4,1fr)}
-body[data-view=index] #stats>div:nth-child(-n+3){display:flex;align-items:center;gap:6px;padding:8px 12px}
-body[data-view=index] #stats>div:nth-child(-n+3) b{font-size:19px;margin:0 0 0 auto}
-body[data-view=index] #stats>div[data-key=all]{grid-column:span 2;order:4}
+body[data-view=index] #stats>div:is([data-key=stale],[data-key^=cold]){display:flex;align-items:center;gap:6px;padding:8px 12px}
+body[data-view=index] #stats>div:is([data-key=stale],[data-key^=cold]) b{font-size:19px;margin:0 0 0 auto}
+body[data-view=index] #stats>div[data-key=all]{grid-column:span 1;order:0}
 body[data-view] .mainnav a{font-size:13px;padding:11px}
 }
 @media(max-width:1050px){
 body[data-view]{--rail:0px;--pad:16px}
 body[data-view] .mainnav[data-view]{display:none}
-body[data-view] .mainnav[data-view].open{display:grid;position:static;width:auto;grid-template-columns:1fr 1fr;border-radius:10px;margin-bottom:16px;padding:8px}
+body[data-view] .mainnav[data-view]:not([hidden]){display:grid;position:static;width:auto;grid-template-columns:1fr 1fr;border-radius:10px;margin-bottom:16px;padding:8px}
 body[data-view] .mainnav .mast,.railFoot{display:none}
 body[data-view] .top24 .menu24{display:inline-flex}
 body[data-view] .mainnav a:nth-of-type(n){margin:0!important}
@@ -295,4 +295,13 @@ body[data-view] .sheet #network .compact-temp:not(:has(small))::after{content:" 
 body[data-view] .sheet #network .compact-temp small{display:inline}
 body[data-view] .sheet #network .compact-temp small::before{content:" °C · "}
 body[data-view] .sheet #network .compact-temp.temp-missing::after{content:""}
+}
+
+body[data-view] #navigation24[hidden]{display:none!important}
+body[data-view] .top24 button.menu24{display:inline-flex}
+@media(min-width:801px) and (max-width:1300px){
+ body[data-view=index] #stats>div[data-key=stale]{grid-column:span 2}
+}
+@media(max-width:800px){
+ body[data-view=index] #stats>div[data-key=all]{grid-column:1/-1}
 }

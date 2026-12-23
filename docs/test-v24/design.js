@@ -30,11 +30,22 @@ brand.className='mast';
 brand.innerHTML='<div><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#62e6c6" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 16a17 17 0 0 1 32 0M3 22h34M7 28h26M13 34h14"/><path fill="#62e6c6" stroke="none" d="M12 18 20 7 28 18 20 15Z"/></svg><strong>ELLX<span>Weather Network</span></strong></div>';
 nav.prepend(brand);
 const bar24=document.createElement('div');bar24.className='top24';
-bar24.innerHTML='<span class="test24">V24 TEST</span><span class="info24">Personal use only · All times UTC</span><time></time>';
+bar24.innerHTML='<span class="test24">V24.1 TEST</span><span class="info24">Personal use only · All times UTC</span><time></time>';
 nav.before(bar24);
-const menu=btn('Menu',()=>{nav.classList.toggle('open');menu.setAttribute('aria-expanded',nav.classList.contains('open'))},'menu24');
-menu.innerHTML=icon(10)+' Menu';menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-controls',nav.id);bar24.prepend(menu);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu.click();menu.focus()}});
+const narrow=window.matchMedia('(max-width: 1050px)');
+const menu=btn('Menu',()=>setNavigation(nav.hidden),'menu24');
+menu.setAttribute('aria-controls',nav.id);bar24.prepend(menu);
+function setNavigation(expanded){
+ nav.hidden=!expanded;
+ document.body.classList.toggle('railClosed',!expanded);
+ menu.setAttribute('aria-expanded',String(expanded));
+ menu.innerHTML=icon(10)+(narrow.matches&&expanded?'Close':'Menu');
+ menu.title=expanded?'Hide navigation':'Show navigation';
+}
+function resetNavigation(){setNavigation(!narrow.matches)}
+resetNavigation();
+narrow.addEventListener('change',resetNavigation);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!nav.hidden&&(narrow.matches||nav.contains(document.activeElement)||document.activeElement===menu)){setNavigation(false);menu.focus()}});
 const night=btn('',()=>setTheme(document.body.dataset.theme!=='dark'),'theme24');
 function setTheme(dark){document.body.dataset.theme=dark?'dark':'light';night.innerHTML=icon(8)+(dark?'Light':'Dark');night.title='Switch colour theme';putPref('theme',document.body.dataset.theme)}
 setTheme(getPref('theme')==='dark');bar24.append(night);
@@ -42,7 +53,7 @@ const clock=bar24.querySelector('time');
 function tick(){clock.textContent=new Date().toISOString().slice(11,16)+' UTC'}
 tick();setInterval(tick,15000);
 const foot=document.createElement('div');foot.className='railFoot';foot.innerHTML='Freezing fog monitor<br><small>For information only<br>Not for flight operations</small>';nav.append(foot);
-document.title='V24 TEST · '+document.title;
+document.title='V24.1 TEST · '+document.title;
 const h=q('h1'), stamp=q('#stamp'), refresh=q('#refresh');
 if(refresh){refresh.innerHTML=icon(12)+'Refresh';refresh.title='Automatic refresh every 20 minutes'}
 if(view==='index'){h.textContent='Network overview';q('#dailyExcel').innerHTML=icon(11)+'Daily Excel'}
