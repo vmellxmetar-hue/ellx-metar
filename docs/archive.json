@@ -10726,5 +10726,21 @@
     "wind_kt": 17,
     "visibility": 4.35,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T11:50:00+00:00",
+    "metar": "METAR ELLX 241150Z 25017KT 4500 BR OVC004 08/07 Q1024 TEMPO 26015G25KT",
+    "temperature_c": 8,
+    "wind_kt": 17,
+    "visibility": 2.8,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T12:20:00+00:00",
+    "metar": "METAR ELLX 241220Z 26015KT 5000 BR OVC003 08/07 Q1024 TEMPO 26015G25KT 4000",
+    "temperature_c": 8,
+    "wind_kt": 15,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
   }
 ]
