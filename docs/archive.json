@@ -10558,5 +10558,13 @@
     "wind_kt": 12,
     "visibility": 1.24,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-24T01:20:00+00:00",
+    "metar": "METAR ELLX 240120Z AUTO 23013KT 2000 -DZ BR OVC003/// 07/06 Q1022 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 13,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
   }
 ]
