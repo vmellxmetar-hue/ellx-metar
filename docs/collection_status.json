@@ -1,27 +1,25 @@
 {
   "schema_version": 1,
   "metar": {
-    "status": "failed",
-    "attempted_utc": "2026-12-24T00:53:26.451440+00:00",
-    "completed_utc": "2026-12-24T00:53:26.485617+00:00",
-    "last_success_utc": "2026-12-24T00:23:27.003230+00:00",
+    "status": "success",
+    "attempted_utc": "2026-12-24T01:23:25.544910+00:00",
+    "completed_utc": "2026-12-24T01:23:25.753288+00:00",
+    "last_success_utc": "2026-12-24T01:23:25.753288+00:00",
     "expected_airports": 1,
-    "covered_airports": 0,
-    "missing_airports": [
-      "ELLX"
-    ],
-    "reports_received": 0,
+    "covered_airports": 1,
+    "missing_airports": [],
+    "reports_received": 47,
     "reports_by_airport": {
-      "ELLX": 0
+      "ELLX": 47
     },
-    "error": "HTTP Error 403: Forbidden",
+    "error": null,
     "provider": "AWC"
   },
   "taf": {
     "status": "success",
-    "attempted_utc": "2026-12-24T00:53:26.585875+00:00",
-    "completed_utc": "2026-12-24T00:53:26.896565+00:00",
-    "last_success_utc": "2026-12-24T00:53:26.896565+00:00",
+    "attempted_utc": "2026-12-24T01:23:25.837027+00:00",
+    "completed_utc": "2026-12-24T01:23:26.161667+00:00",
+    "last_success_utc": "2026-12-24T01:23:26.161667+00:00",
     "expected_airports": 1,
     "covered_airports": 1,
     "missing_airports": [],

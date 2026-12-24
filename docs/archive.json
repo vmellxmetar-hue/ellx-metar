@@ -10542,5 +10542,21 @@
     "wind_kt": 14,
     "visibility": 1.24,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-24T00:20:00+00:00",
+    "metar": "METAR ELLX 240020Z AUTO 23012KT 2000 -SHRA BR OVC003/// 06/06 Q1022 TEMPO 23015G25KT 2500 -DZ BR OVC002",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-24T00:50:00+00:00",
+    "metar": "METAR ELLX 240050Z AUTO 23012KT 2000 -DZ BR BKN003/// OVC004/// 07/06 Q1022 TEMPO 23015G25KT 2500 -DZ BR OVC002",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
   }
 ]
