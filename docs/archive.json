@@ -11214,5 +11214,13 @@
     "wind_kt": 8,
     "visibility": 2.17,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-25T18:20:00+00:00",
+    "metar": "METAR ELLX 251820Z 25008KT 3000 BR SCT004 BKN006 08/08 Q1031 TEMPO 2500 BKN004",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 1.86,
+    "qnh_hpa": 1031
   }
 ]
