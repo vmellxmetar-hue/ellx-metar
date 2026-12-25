@@ -11014,5 +11014,13 @@
     "wind_kt": 9,
     "visibility": 1.55,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-25T05:50:00+00:00",
+    "metar": "METAR ELLX 250550Z 25010KT 2500 BR OVC002 07/07 Q1025 TEMPO 1200 OVC001",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": 1.55,
+    "qnh_hpa": 1025
   }
 ]
