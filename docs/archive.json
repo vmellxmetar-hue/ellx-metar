@@ -10958,5 +10958,13 @@
     "wind_kt": 10,
     "visibility": 1.68,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-25T02:20:00+00:00",
+    "metar": "METAR ELLX 250220Z AUTO 26010KT 2700 -SHRA BR OVC002/// 07/07 Q1025 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": 1.68,
+    "qnh_hpa": 1025
   }
 ]
