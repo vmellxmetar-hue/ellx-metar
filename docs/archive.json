@@ -10918,5 +10918,13 @@
     "wind_kt": 12,
     "visibility": 1.24,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T23:50:00+00:00",
+    "metar": "METAR ELLX 242350Z 26010KT 2000 BR OVC002 06/06 Q1024 BECMG 0800 FG OVC001",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": 1.24,
+    "qnh_hpa": 1024
   }
 ]
