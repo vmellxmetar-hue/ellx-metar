@@ -10926,5 +10926,13 @@
     "wind_kt": 10,
     "visibility": 1.24,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T00:20:00+00:00",
+    "metar": "METAR ELLX 250020Z AUTO 26010KT 2700 -SHRA BR OVC002/// 06/06 Q1025 BECMG 0800 FG OVC001",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": 1.68,
+    "qnh_hpa": 1025
   }
 ]
