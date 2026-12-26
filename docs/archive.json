@@ -11310,5 +11310,13 @@
     "wind_kt": 4,
     "visibility": 3.11,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-26T00:20:00+00:00",
+    "metar": "METAR ELLX 260020Z AUTO 23005KT 9999 SCT003/// OVC005/// 08/07 Q1032 TEMPO 3000 BR BKN003",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
