@@ -11510,5 +11510,13 @@
     "wind_kt": 7,
     "visibility": 0.06,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-26T12:50:00+00:00",
+    "metar": "METAR ELLX 261250Z 20008KT 170V230 0100 R24/0750N FG VV001 05/05 Q1027 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": 0.06,
+    "qnh_hpa": 1027
   }
 ]
