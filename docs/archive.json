@@ -11334,5 +11334,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-26T01:50:00+00:00",
+    "metar": "METAR ELLX 260150Z AUTO 23006KT 2000 BR BKN002/// OVC003/// 07/07 Q1032 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1032
   }
 ]
