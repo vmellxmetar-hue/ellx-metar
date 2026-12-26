@@ -11430,5 +11430,13 @@
     "wind_kt": 6,
     "visibility": 0.12,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-26T07:50:00+00:00",
+    "metar": "METAR ELLX 260750Z 21007KT 190V250 1000 R24/1100VP2000D BR OVC001 05/05 Q1030 TEMPO 2000 BR",
+    "temperature_c": 5,
+    "wind_kt": 7,
+    "visibility": 0.62,
+    "qnh_hpa": 1030
   }
 ]
