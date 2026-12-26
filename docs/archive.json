@@ -11422,5 +11422,13 @@
     "wind_kt": 6,
     "visibility": 0.12,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-26T07:20:00+00:00",
+    "metar": "METAR ELLX 260720Z 19006KT 0200 R24/0900VP2000U FG VV002 06/06 Q1030 TEMPO 2000 BR",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 0.12,
+    "qnh_hpa": 1030
   }
 ]
