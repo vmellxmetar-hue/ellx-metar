@@ -12038,5 +12038,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T21:50:00+00:00",
+    "metar": "METAR ELLX 272150Z 22011KT 9000 OVC003 05/05 Q1019 TEMPO 2500 -DZ",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": 5.59,
+    "qnh_hpa": 1019
   }
 ]
