@@ -11974,5 +11974,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-27T17:50:00+00:00",
+    "metar": "METAR ELLX 271750Z 22006KT CAVOK 03/03 Q1020 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
