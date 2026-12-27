@@ -11846,5 +11846,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-27T09:50:00+00:00",
+    "metar": "METAR ELLX 270950Z 25011KT 9999 FEW009 SCT012 05/04 Q1021 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
