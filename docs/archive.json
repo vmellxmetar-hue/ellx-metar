@@ -12166,5 +12166,13 @@
     "wind_kt": 11,
     "visibility": 2.49,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T05:50:00+00:00",
+    "metar": "METAR ELLX 280550Z 24012KT 4000 BR BKN003 OVC004 08/07 Q1016 TEMPO 2000",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": 2.49,
+    "qnh_hpa": 1016
   }
 ]
