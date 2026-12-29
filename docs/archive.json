@@ -12454,5 +12454,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-28T23:50:00+00:00",
+    "metar": "METAR ELLX 282350Z 27008KT 9999 SCT007 BKN045 07/06 Q1022 BECMG BKN006",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
