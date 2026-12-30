@@ -12950,5 +12950,13 @@
     "wind_kt": 12,
     "visibility": 3.11,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-30T06:50:00+00:00",
+    "metar": "METAR ELLX 300650Z 22013KT 5000 -DZRA SCT002 BKN003 06/06 Q1012 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 3.11,
+    "qnh_hpa": 1012
   }
 ]
