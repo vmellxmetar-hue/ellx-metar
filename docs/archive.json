@@ -12862,5 +12862,13 @@
     "wind_kt": 14,
     "visibility": 2.17,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-30T01:20:00+00:00",
+    "metar": "METAR ELLX 300120Z AUTO 21014KT 180V240 2000 -DZ BKN003/// OVC004/// 06/06 Q1016 TEMPO 2500 -RADZ BKN004",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": 1.24,
+    "qnh_hpa": 1016
   }
 ]
