@@ -13254,5 +13254,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-31T01:50:00+00:00",
+    "metar": "METAR ELLX 310150Z AUTO 22008KT 9999 FEW009/// SCT013/// OVC020/// 05/04 Q0999 TEMPO BKN003",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
