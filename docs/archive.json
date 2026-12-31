@@ -13246,5 +13246,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-31T01:20:00+00:00",
+    "metar": "METAR ELLX 310120Z AUTO 23008KT 9999 BKN025/// OVC064/// 05/04 Q0999 RERA TEMPO BKN003",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
