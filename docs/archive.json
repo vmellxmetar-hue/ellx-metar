@@ -13518,5 +13518,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-31T18:20:00+00:00",
+    "metar": "METAR ELLX 311820Z COR 23013KT 9999 -SHRA SCT009 SCT010 BKN013 03/02 Q1000 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
