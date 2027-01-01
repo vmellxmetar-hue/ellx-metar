@@ -13806,5 +13806,13 @@
     "wind_kt": 19,
     "visibility": 2.17,
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2027-01-01T12:20:00+00:00",
+    "metar": "METAR ELLX 011220Z 17017KT 2000 SN SCT004 BKN006 01/01 Q0984 TEMPO 18020G32KT",
+    "temperature_c": 1,
+    "wind_kt": 17,
+    "visibility": 1.24,
+    "qnh_hpa": 984
   }
 ]
