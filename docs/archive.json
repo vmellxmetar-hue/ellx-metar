@@ -13934,5 +13934,13 @@
     "wind_kt": 24,
     "visibility": 4.97,
     "qnh_hpa": 977
+  },
+  {
+    "utc": "2027-01-01T20:20:00+00:00",
+    "metar": "METAR ELLX 012020Z 24023G37KT 9999 -RA FEW010 BKN015 03/02 Q0978 TEMPO 23025G40KT BKN008",
+    "temperature_c": 3,
+    "wind_kt": 23,
+    "visibility": "6+",
+    "qnh_hpa": 978
   }
 ]
