@@ -13846,5 +13846,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 979
+  },
+  {
+    "utc": "2027-01-01T14:50:00+00:00",
+    "metar": "METAR ELLX 011450Z 20015KT 7000 RA SCT006 BKN009 02/02 Q0978 TEMPO 20020G32KT",
+    "temperature_c": 2,
+    "wind_kt": 15,
+    "visibility": 4.35,
+    "qnh_hpa": 978
   }
 ]
