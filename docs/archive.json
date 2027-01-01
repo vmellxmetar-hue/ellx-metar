@@ -13798,5 +13798,13 @@
     "wind_kt": 18,
     "visibility": 3.73,
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2027-01-01T11:50:00+00:00",
+    "metar": "METAR ELLX 011150Z 17019G32KT 3500 SNRA FEW004 OVC006 02/01 Q0986 TEMPO 18020G32KT",
+    "temperature_c": 2,
+    "wind_kt": 19,
+    "visibility": 2.17,
+    "qnh_hpa": 986
   }
 ]
