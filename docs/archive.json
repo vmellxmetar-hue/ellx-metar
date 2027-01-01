@@ -13814,5 +13814,13 @@
     "wind_kt": 17,
     "visibility": 1.24,
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2027-01-01T12:50:00+00:00",
+    "metar": "METAR ELLX 011250Z 17016G28KT 140V210 1000 R24/1300VP2000U SN BKN004 01/00 Q0982 RERASN TEMPO 18020G32KT",
+    "temperature_c": 1,
+    "wind_kt": 16,
+    "visibility": 0.62,
+    "qnh_hpa": 982
   }
 ]
