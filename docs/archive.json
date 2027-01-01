@@ -13830,5 +13830,13 @@
     "wind_kt": 15,
     "visibility": 0.62,
     "qnh_hpa": 981
+  },
+  {
+    "utc": "2027-01-01T13:50:00+00:00",
+    "metar": "METAR ELLX 011350Z 19016G29KT 140V220 4500 -SN SCT005 BKN006 01/01 Q0980 RESN NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 16,
+    "visibility": 2.8,
+    "qnh_hpa": 980
   }
 ]
