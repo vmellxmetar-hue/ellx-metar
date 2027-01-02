@@ -14022,5 +14022,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2027-01-02T01:50:00+00:00",
+    "metar": "METAR ELLX 020150Z AUTO 26014KT 7000 -RASN SCT006/// BKN007/// OVC009/// 01/01 Q0992 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 992
   }
 ]
